@@ -63,6 +63,7 @@ export default function Footer() {
         </a>
       </div>
       <div>&copy; 2026 COC CONCERTZ &mdash; ALL RIGHTS RESERVED</div>
+      <div style={{ marginTop: 12, fontFamily: "var(--font-mono)", fontSize: "0.7rem" }}><a href="https://context.thezao.com" target="_blank" rel="noopener noreferrer" style={{ color: "var(--cyan)", textDecoration: "none" }}>Context boxes: context.thezao.com</a></div>
     </footer>
   );
 }

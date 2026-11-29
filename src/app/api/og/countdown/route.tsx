@@ -5,7 +5,7 @@ export const runtime = "edge";
 // The next show date. Update this when COC #8 date is locked.
 const NEXT_SHOW_DATE: string | null = null; // e.g. "2026-08-09T20:00:00Z"
 const NEXT_SHOW_LABEL = "COC CONCERTZ #8";
-const NEXT_SHOW_DATE_DISPLAY = "AUG 2026 · DATE TBA";
+const NEXT_SHOW_DATE_DISPLAY = "SAT 12 DEC 2026";
 
 export async function GET() {
   const now = new Date();

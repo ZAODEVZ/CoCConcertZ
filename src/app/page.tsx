@@ -32,7 +32,7 @@ import WaveWarzHistory from "@/components/home/WaveWarzHistory";
 const eventJsonLd = {
   "@context": "https://schema.org",
   "@type": "MusicEvent",
-  name: "COC Concertz #8: Coming Soon",
+  name: "COC Concertz #8: Sat 12 Dec 2026",
   eventStatus: "https://schema.org/EventScheduled",
   eventAttendanceMode: "https://schema.org/OnlineEventAttendanceMode",
   location: {
@@ -41,7 +41,7 @@ const eventJsonLd = {
   },
   image: ["https://cocconcertz.com/images/coc-banner-dark.jpeg"],
   description:
-    "COC Concertz #8 — live virtual music + WaveWarZ battles. Free entry, no wallet required. Date announcement coming soon.",
+    "COC Concertz #8 - live virtual music + WaveWarZ battles. Free entry, no wallet required. Sat 12 Dec 2026.",
   organizer: {
     "@type": "Organization",
     name: "COC Concertz",

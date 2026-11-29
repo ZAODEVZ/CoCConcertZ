@@ -7,10 +7,10 @@ import type { Event } from "@/lib/types";
 const HARDCODED_EVENTS = [
   {
     id: "hc-8",
-    tag: "Coming Soon",
+    tag: "Next Up",
     name: "+COC CONCERTZ #8",
-    desc: "The next chapter. Date and artists TBA — sign up at ticket.cocconcertz.com to be notified.",
-    date: "AUG 2026 · DATE TBA",
+    desc: "The December show, Sat 12 Dec 2026. Sign up at ticket.cocconcertz.com to be notified.",
+    date: "SAT 12 DEC 2026",
     isNextUp: true,
     rsvpLink: "https://ticket.cocconcertz.com",
   },

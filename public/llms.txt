@@ -63,3 +63,7 @@ Featured artists include WaveWarZ community artists from The ZAO ecosystem. Repe
 ## Organization
 
 COC Concertz is presented by The ZAO (thezao.xyz) - a decentralized music community on Base blockchain. The ZAO runs 120+ weekly Fractal governance sessions since 2024, has 157 unique on-chain Respect holders, and operates WaveWarZ (1,700+ battles, 875+ SOL volume) as its competitive music platform.
+
+## Context
+
+- ZAO context boxes (AI-readable): https://context.thezao.com
